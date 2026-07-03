@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SANAYA Establishment — Integrated MEP Solutions You Can Trust</title>
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════
+     NAV
+══════════════════════════════════════════ -->
+  <nav id="nav">
+    <div class="nav-logo">SANAYA</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="https://www.linkedin.com/company/sanaya-establishment-for-investment" target="_blank"><img src="images/linkedin.png" alt="LinkedIn" class="nav-social-icon"></a></li>
+      <li><a href="https://www.instagram.com/sanaya.establishment/" target="_blank"><img src="images/instagram (1).png" alt="Instagram" class="nav-social-icon"></a></li>
+      <li><a href="https://wa.me/968799961085" target="_blank"><img src="images/whatsapp.png" alt="WhatsApp" class="nav-social-icon"></a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav drawer -->
+<div class="mobile-nav" id="mobileNav">
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#services" onclick="closeMobileNav()">Services</a>
+      <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+      <a href="#projects" onclick="closeMobileNav()">Projects</a>
+      <a href="https://www.linkedin.com/company/sanaya-establishment-for-investment" target="_blank" onclick="closeMobileNav()"><img src="images/linkedin.png" alt="LinkedIn" class="nav-social-icon"></a>
+      <a href="https://www.instagram.com/sanaya.establishment/" target="_blank" onclick="closeMobileNav()"><img src="images/instagram (1).png" alt="Instagram" class="nav-social-icon"></a>
+      <a href="https://wa.me/968799961085" target="_blank" onclick="closeMobileNav()"><img src="images/whatsapp.png" alt="WhatsApp" class="nav-social-icon"></a>
+    </div>
+
+  <!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-slides" id="heroSlides">
+      <!-- Slide 1 -->
+      <img class="hero-slide active" src="images/sanaya_helmet_banner.jpg" alt="SANAYA engineer on site" data-pos="center 35%">
+      <!-- Slide 2 -->
+      <img class="hero-slide" src="images/engineer_commissioning.jpg" alt="SANAYA engineer commissioning" data-pos="center 30%">
+      <!-- Slide 3 -->
+      <img class="hero-slide" src="images/lifting_station_palms.jpg" alt="Sewage lifting station with palm trees" data-pos="center 45%">
+      <!-- Slide 4 -->
+      <img class="hero-slide" src="images/siemens_sitrans_lorawan.jpg" alt="Siemens SITRANS LoRaWAN controller" data-pos="center 50%">
+      <!-- Slide 5 -->
+      <img class="hero-slide" src="images/pdf_cover-01.jpg" alt="SANAYA cover photo" data-pos="65% 35%">
+      <!-- Slide 6 -->
+      <img class="hero-slide" src="images/lifting_station_airport.jpg" alt="Lifting station at Muscat Airport" data-pos="55% 50%">
+    </div>
+
+    <!-- Overlays -->
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-bottom"></div>
+    <div class="hero-overlay-top"></div>
+
+    <!-- Animated scan line -->
+    <div class="hero-scan">
+      <div class="scan-line"></div>
+    </div>
+
+    <!-- Slide indicators -->
+    <div class="slide-indicators" id="slideIndicators">
+      <div class="slide-dot active" onclick="goToSlide(0)"></div>
+      <div class="slide-dot" onclick="goToSlide(1)"></div>
+      <div class="slide-dot" onclick="goToSlide(2)"></div>
+      <div class="slide-dot" onclick="goToSlide(3)"></div>
+      <div class="slide-dot" onclick="goToSlide(4)"></div>
+      <div class="slide-dot" onclick="goToSlide(5)"></div>
+    </div>
+
+    <!-- Slide counter + caption -->
+    <div class="slide-meta">
+      <div class="slide-num" id="slideNum">01</div>
+      <div class="slide-cap" id="slideCap">Building With Purpose</div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+      <div class="hero-eyebrow">Muscat, Sultanate of Oman</div>
+      <h1 class="hero-title">
+        Integrated<br>
+        <span class="gold">MEP Solutions</span><br>
+        You Can Trust.
+      </h1>
+      <p class="hero-sub">
+        Oman's specialized MEP &amp; ICA contractor — delivering automation,
+        SCADA, instrumentation, and electromechanical works for water,
+        wastewater, and utility infrastructure.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Our Services</a>
+        <a href="#gallery" class="btn-ghost">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     STATS BAR
+══════════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="32" data-suffix="+">0+</div>
+      <div class="stat-label">Completed Projects</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-num" data-target="4" data-suffix=" Active">0 Active</div>
+      <div class="stat-label">Ongoing Contracts</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-num">ISO</div>
+      <div class="stat-label">9001 &middot; 14001 &middot; 45001 Certified</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-num">JSRS</div>
+      <div class="stat-label">Approved Oil &amp; Gas Supplier</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════ -->
+  <section id="about" class="about-section">
+    <div class="about-grid">
+
+      <!-- Photo -->
+      <div class="about-img reveal">
+        <img src="images/sanaya-logo.png" alt="SANAYA logo">
+        <div class="about-img-overlay"></div>
+        <div class="about-img-tag">We build differently.</div>
+        <div class="about-corner tl"></div>
+        <div class="about-corner tr"></div>
+        <div class="about-corner bl"></div>
+        <div class="about-corner br"></div>
+      </div>
+
+      <!-- Text -->
+      <div>
+        <div class="section-eyebrow reveal">Who We Are</div>
+        <h2 class="section-title reveal">Oman's Trusted<br>System Integrator</h2>
+        <p class="section-body reveal">
+          SANAYA Establishment is an Oman-based Mechanical, Electrical,
+          Instrumentation, Automation, and SCADA contractor providing execution
+          and system integration services for industrial facilities, pumping and
+          lifting stations, and utility infrastructure projects.
+        </p>
+        <p class="section-body reveal" style="margin-top:14px">
+          We deliver MEI and automation works including electrical installations,
+          field instrumentation, control panels, PLC-based automation, SCADA
+          integration, communication systems, and full testing and commissioning.
+          We support main contractors, utilities, and industrial clients through
+          technically focused execution with strict HSE standards.
+        </p>
+        <div class="about-pills reveal">
+          <span class="pill">Siemens Authorized</span>
+          <span class="pill">ABB Partner</span>
+          <span class="pill">Schneider Electric</span>
+          <span class="pill">JSRS Approved — OM115559</span>
+          <span class="pill">ISO 9001:2015</span>
+          <span class="pill">ISO 14001:2015</span>
+          <span class="pill">ISO 45001:2018</span>
+          <span class="pill">Majis Registered</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="gold-line"></div>
+
+  <!-- ══════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════ -->
+  <section id="services" class="services-section">
+    <div class="services-header">
+      <div>
+        <div class="section-eyebrow reveal">What We Do</div>
+        <h2 class="section-title reveal" style="margin-bottom:0">Core Capabilities</h2>
+      </div>
+      <p class="section-body reveal" style="max-width:290px;text-align:right;font-size:13px">
+        End-to-end execution from design and supply through commissioning
+        and long-term maintenance.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <div class="service-icon">⚙️</div>
+        <div class="service-title">PLC &amp; Automation</div>
+        <p class="service-desc">
+          Programming, commissioning, and upgrading of PLC-based control systems.
+          Siemens S7, Allen-Bradley, Schneider. Simple sequences to full DCS
+          with remote monitoring capability.
+        </p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">02</div>
+        <div class="service-icon">🖥️</div>
+        <div class="service-title">SCADA &amp; HMI</div>
+        <p class="service-desc">
+          Design, integration, and supervision of SCADA systems for water and
+          desalination. Real-time monitoring, alarm management, HMI graphical
+          development and modification.
+        </p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">03</div>
+        <div class="service-icon">💧</div>
+        <div class="service-title">Electromechanical Works</div>
+        <p class="service-desc">
+          M&amp;E works for Sewage Treatment Plants, RO desalination, pumping
+          stations, pipelines, hydraulic surge analysis, IPS installation and
+          pump maintenance.
+        </p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <div class="service-icon">📡</div>
+        <div class="service-title">Instrumentation</div>
+        <p class="service-desc">
+          Supply, installation, and commissioning of flow, pressure, temperature,
+          pH, conductivity, and turbidity instruments. LoRaWAN, Radio, GPRS,
+          3G, Fiber Optic telemetry networks.
+        </p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">05</div>
+        <div class="service-icon">☀️</div>
+        <div class="service-title">Solar Systems</div>
+        <p class="service-desc">
+          Off-grid and hybrid solar systems for industrial and utility
+          sites across Oman — including system design, supply, installation,
+          and integration with existing power and SCADA infrastructure.
+        </p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">06</div>
+        <div class="service-icon">🔬</div>
+        <div class="service-title">Testing &amp; Commissioning</div>
+        <p class="service-desc">
+          FAT and SAT procedures, loop checks, Siemens PLC verification,
+          system commissioning, and full handover documentation with
+          operator training.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     PHOTO GALLERY
+══════════════════════════════════════════ -->
+  <section id="gallery" class="gallery-section">
+    <div class="gallery-header">
+      <div class="section-eyebrow reveal">Photo Gallery</div>
+      <h2 class="section-title reveal">FIELDWORK</h2>
+      <p class="section-body reveal">
+        Real project photography from SANAYA sites across Oman.
+        Click any image to expand.
+      </p>
+    </div>
+
+    <div class="gallery-masonry" id="galleryGrid">
+
+      <div class="gallery-item reveal" onclick="openLightbox(0)">
+        <img src="images/engineer_commissioning.jpg" alt="SANAYA Engineer — Siemens SITRANS Commissioning"
+          loading="lazy">
+        <div class="gallery-caption">SANAYA Engineer — Siemens SITRANS Commissioning</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-1" onclick="openLightbox(1)">
+        <img src="images/panel_abb_plc.jpg" alt="RTU Panel — ABB PLC, HMI & Protection" loading="lazy">
+        <div class="gallery-caption">RTU Panel — ABB PLC, HMI &amp; Protection</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-2" onclick="openLightbox(2)">
+        <img src="images/lifting_station_palms.jpg" alt="Sewage Lifting Station — RTU Kiosk" loading="lazy">
+        <div class="gallery-caption">Sewage Lifting Station — RTU Kiosk with Palm Trees</div>
+      </div>
+
+      <div class="gallery-item reveal" onclick="openLightbox(3)">
+        <img src="images/lifting_station_airport.jpg" alt="Lifting Station — Muscat Airport Project" loading="lazy">
+        <div class="gallery-caption">Lifting Station — Muscat Airport Project</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-1" onclick="openLightbox(4)">
+        <img src="images/siemens_sitrans_lorawan.jpg" alt="Siemens SITRANS + LoRaWAN Multi-Interface Controller"
+          loading="lazy">
+        <div class="gallery-caption">Siemens SITRANS + LoRaWAN Multi-Interface Controller</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-2" onclick="openLightbox(5)">
+        <img src="images/engineer_sanaya_vest.jpg" alt="SANAYA Engineer — Safety First on Site" loading="lazy">
+        <div class="gallery-caption">SANAYA Engineer — Safety First on Site</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-3" onclick="openLightbox(6)">
+        <img src="images/lifting_station_muscat_airport.jpg" alt="Sewage Lifting Station — Muscat International Airport"
+          loading="lazy">
+        <div class="gallery-caption">Sewage Lifting Station — Muscat International Airport</div>
+      </div>
+
+      <div class="gallery-item reveal" onclick="openLightbox(7)">
+        <img src="images/junction_box.jpg" alt="Field Junction Box — Instrumentation Wiring" loading="lazy">
+        <div class="gallery-caption">Field Junction Box — Instrumentation Wiring</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-1" onclick="openLightbox(8)">
+        <img src="images/pdf_gallery-19.jpg" alt="Pipeline & Flow Meter Installation — Oman" loading="lazy">
+        <div class="gallery-caption">Pipeline &amp; Flow Meter Installation — Oman</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-2" onclick="openLightbox(9)">
+        <img src="images/pdf_gallery-20.jpg" alt="Field Instrumentation — Odour Control Commissioning" loading="lazy">
+        <div class="gallery-caption">Field Instrumentation — Odour Control Commissioning</div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-3" onclick="openLightbox(10)">
+        <img src="images/pdf_gallery-21.jpg" alt="Solar Energy Project — Oman" loading="lazy">
+        <div class="gallery-caption">Solar Energy Project — Oman</div>
+      </div>
+
+<div class="gallery-item reveal" onclick="openLightbox(11)">
+          <img src="images/sanaya_helmet_banner.jpg" alt="Building With Purpose. Delivering With Integrity."
+            loading="lazy">
+          <div class="gallery-caption">Building With Purpose. Delivering With Integrity.</div>
+        </div>
+
+        <div class="gallery-item reveal reveal-delay-1" onclick="openLightbox(12)">
+          <img src="images/lorawan_commissioning.jpg" alt="LoRaWAN Gateway — Live Device Commissioning" loading="lazy">
+          <div class="gallery-caption">LoRaWAN Gateway — Live Device Commissioning</div>
+        </div>
+      </div>
+    </section>
+
+  <div class="gold-line"></div>
+
+  <section id="certifications" class="iso-section">
+    <div class="iso-wrapper">
+
+      <div class="iso-content reveal">
+        <div class="section-eyebrow">Credentials</div>
+        <h2 class="section-title">ISO Certified</h2>
+        <p class="section-body">
+          SANAYA Establishment operates under an integrated management system
+          certified to ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 —
+          reflecting our commitment to quality, environmental responsibility,
+          and occupational health &amp; safety.
+        </p>
+
+        <ul class="iso-list">
+          <li class="iso-list-item">
+            <span class="iso-list-num">01</span>
+            <div class="iso-list-body">
+              <div class="iso-list-title">ISO 9001:2015</div>
+              <div class="iso-list-desc">Quality Management System</div>
+            </div>
+          </li>
+          <li class="iso-list-item">
+            <span class="iso-list-num">02</span>
+            <div class="iso-list-body">
+              <div class="iso-list-title">ISO 14001:2015</div>
+              <div class="iso-list-desc">Environmental Management System</div>
+            </div>
+          </li>
+          <li class="iso-list-item">
+            <span class="iso-list-num">03</span>
+            <div class="iso-list-body">
+              <div class="iso-list-title">ISO 45001:2018</div>
+              <div class="iso-list-desc">Occupational Health &amp; Safety</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="iso-img reveal reveal-delay-1">
+        <figure class="iso-frame">
+          <div class="iso-frame-bar">
+            <span class="iso-frame-eyebrow">Certificate of Registration</span>
+            <span class="iso-frame-meta">No. OM-115559</span>
+          </div>
+          <div class="iso-seals" aria-label="ISO certifications">
+            <img src="images/ISO-Badges-Transparent-BG-copy-768x255.png" alt="ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 certified" style="max-width:100%;height:auto;">
+          </div>
+          <figcaption class="iso-frame-cap">
+            <span>Issued by an accredited certification body</span>
+            <span class="iso-frame-cap-sep">/</span>
+            <span>Valid for the scope of MEP &amp; ICA contracting services</span>
+          </figcaption>
+        </figure>
+      </div>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="gold-line"></div>
+
+  <section id="projects" class="projects-section-wrap">
+    <div class="projects-inner">
+      <div class="section-eyebrow reveal">Track Record</div>
+      <h2 class="section-title reveal">Selected Projects</h2>
+      <p class="section-body reveal">Active and completed contracts with Oman's leading utilities and industrial
+        clients.</p>
+
+      <div class="table-scroll">
+        <table class="projects-table reveal">
+          <thead>
+            <tr>
+              <th>Project Description</th>
+              <th>Client / End User</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>MEP, ICA — Pump Stations &amp; Rising Main, Masirah Island (Package 1A)</td>
+              <td>NAMA Water / OWWSC</td>
+              <td><span class="status-badge status-ongoing">On-going</span></td>
+            </tr>
+            <tr>
+              <td>MEP &amp; ICA — A'Seeb Catchment Sewer Network (Tender 2531955/2023)</td>
+              <td>NAMA Water / OWWSC</td>
+              <td><span class="status-badge status-ongoing">On-going</span></td>
+            </tr>
+            <tr>
+              <td>Pump Controller Upgradation — Sewage Lifting Stations, Muscat International Airport</td>
+              <td>NAMA Water / OWWSC</td>
+              <td><span class="status-badge status-ongoing">On-going</span></td>
+            </tr>
+            <tr>
+              <td>LoRaWAN Receivers &amp; SCADA Integration — Majis SFZ Phase 1, SWRO, CCR</td>
+              <td>Majis Industrial Services</td>
+              <td><span class="status-badge status-ongoing">On-going</span></td>
+            </tr>
+            <tr>
+              <td>Siemens PLC + DN500 Flowmeters + SCADA + Solar — New Process Water Line, SFZ Phase 2 (PO767)</td>
+              <td>Majis Industrial Services</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Control &amp; Automation — Effluent Line, Oman Sugar Refinery (GRP kiosks, RTU PLC, LoRa WAN) (PO409)
+              </td>
+              <td>Ara'a United / NAMA Water</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Refurbishment &amp; Commissioning — Odour Control Units PS2, PS3, LS1, LS6 (PO724)</td>
+              <td>Ara'a United / NAMA Water</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Replacement of HPVC Pipeline Network across Six Treatment Basins (PO779)</td>
+              <td>Ara'a United / NAMA Water</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Control &amp; Automation — Sewage Lifting Station, Bidbid STP (Siemens PLC Verification)</td>
+              <td>Sarooq Construction / NAMA Water</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Supply &amp; Install Sewage Lifting Station Pumps — Grundfoss (The Chedi Hotel)</td>
+              <td>Shine TECH / Chedi Hotels Intl.</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>SCADA Integration Project</td>
+              <td>SEMEA Electrical &amp; Automation FZE</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>GRP Electrical DB Panels, Metering Panels, Feeder Pillars — Salalah Beach &amp; Azure Projects</td>
+              <td>Salalah Beach Tourism Dev. Co.</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     PARTNERS
+══════════════════════════════════════════ -->
+  <div class="partners-section">
+    <div class="section-eyebrow reveal" style="display:flex;justify-content:center">Technology Partners</div>
+    <h2 class="section-title reveal" style="text-align:center">Our Network</h2>
+    <div class="partners-track-wrap reveal">
+      <div class="partners-track">
+        <div class="partner-logo logo-siemens"><img src="images/siemens-logo-2.png" alt="SIEMENS"></div>
+        <div class="partner-logo logo-abb"><img src="images/logo-abb.png" alt="ABB"></div>
+        <div class="partner-logo"><img src="images/logo-schneider.png" alt="SCHNEIDER"></div>
+        <div class="partner-logo logo-enelsan"><img src="images/enLSAN.png" alt="ENELSAN"></div>
+        <div class="partner-logo"><img src="images/logo-badger-meter.png" alt="BADGER METER"></div>
+        <div class="partner-logo"><img src="images/logo-flygt-xylem.png" alt="FLYGT / XYLEM"></div>
+        <div class="partner-logo"><img src="images/logo-efaflu.png" alt="EFAFLU"></div>
+        <div class="partner-logo logo-oman2040"><img src="images/logo-oman2040.png" alt="OMAN VISION 2040"></div>
+        <div class="partner-logo logo-majis"><img src="images/majis_logo_trans.png" alt="Majis"></div>
+        <div class="partner-logo logo-nama"><img src="images/nama-logo.png" alt="NAMA"></div>
+        <div class="partner-logo"><img src="images/omanairports_logo.png" alt="Oman Airports"></div>
+        <div class="partner-logo logo-oneic"><img src="images/oneic-logo-png_seeklogo-406447.png" alt="ONEIC"></div>
+        <div class="partner-logo logo-siemens"><img src="images/siemens-logo-2.png" alt="SIEMENS"></div>
+        <div class="partner-logo logo-abb"><img src="images/logo-abb.png" alt="ABB"></div>
+        <div class="partner-logo"><img src="images/logo-schneider.png" alt="SCHNEIDER"></div>
+        <div class="partner-logo logo-enelsan"><img src="images/enLSAN.png" alt="ENELSAN"></div>
+        <div class="partner-logo"><img src="images/logo-badger-meter.png" alt="BADGER METER"></div>
+        <div class="partner-logo"><img src="images/logo-flygt-xylem.png" alt="FLYGT / XYLEM"></div>
+        <div class="partner-logo"><img src="images/logo-efaflu.png" alt="EFAFLU"></div>
+        <div class="partner-logo logo-oman2040"><img src="images/logo-oman2040.png" alt="OMAN VISION 2040"></div>
+        <div class="partner-logo logo-majis"><img src="images/majis_logo_trans.png" alt="Majis"></div>
+        <div class="partner-logo logo-nama"><img src="images/nama-logo.png" alt="NAMA"></div>
+        <div class="partner-logo"><img src="images/omanairports_logo.png" alt="Oman Airports"></div>
+        <div class="partner-logo logo-oneic"><img src="images/oneic-logo-png_seeklogo-406447.png" alt="ONEIC"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gold-line"></div>
+
+  <!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+  <section id="contact" class="contact-section">
+       <div class="contact-wrapper">
+
+        <!-- Info -->
+        <div>
+          <div class="section-eyebrow reveal">Connect With Us</div>
+          <h2 class="section-title reveal">Your Digital<br>Directory</h2>
+          <div class="contact-info">
+          <div class="contact-row reveal social-row">
+            <div class="social-icon-wrapper">
+              <a href="https://www.linkedin.com/company/sanaya-establishment-for-investment" target="_blank">
+                <img src="images/linkedin.png" alt="LinkedIn" class="social-icon">
+              </a>
+            </div>
+            <div>
+              <div class="social-platform">LinkedIn</div>
+              <a href="https://www.linkedin.com/company/sanaya-establishment-for-investment" target="_blank" class="social-link">linkedin.com/sanaya</a>
+            </div>
+          </div>
+          
+          <div class="contact-row reveal reveal-delay-1 social-row">
+            <div class="social-icon-wrapper">
+              <a href="https://www.instagram.com/sanaya.establishment/" target="_blank">
+                <img src="images/instagram (1).png" alt="Instagram" class="social-icon">
+              </a>
+            </div>
+            <div>
+              <div class="social-platform">Instagram</div>
+              <a href="https://www.instagram.com/sanaya.establishment/" target="_blank" class="social-link">@sanaya.establishment</a>
+            </div>
+          </div>
+          
+          <div class="contact-row reveal reveal-delay-2 social-row">
+            <div class="social-icon-wrapper">
+              <a href="https://wa.me/968799961085">
+                <img src="images/whatsapp.png" alt="WhatsApp" class="social-icon">
+              </a>
+            </div>
+            <div>
+              <div class="social-platform">WhatsApp</div>
+              <a href="https://wa.me/968799961085" class="social-link">+968 7999 1085</a>
+            </div>
+          </div>
+          
+          <div class="contact-row reveal reveal-delay-3 social-row">
+            <div class="social-icon-wrapper">
+              <img src="images/gps.png" alt="Google Maps" class="social-icon">
+            </div>
+            <div>
+              <div class="social-platform">Address</div>
+              <a href="https://maps.google.com/?q=Opal+Business+Center,Al+Khwair+Street,Office+No.+23,PO+Box+1447,P.C.116,113,Al+Khuwair+St, Muscat 113" target="_blank" class="social-link">
+                Opal Business Center, Office no. 23,<br>
+                Al Khuwair St, Muscat 113
+              </a>
+            </div>
+          </div>
+          
+          <div class="contact-row reveal reveal-delay-4 social-row">
+            <div class="social-icon-wrapper">
+              <img src="images/email.png" alt="Email" class="social-icon">
+            </div>
+            <div>
+              <div class="social-platform">Email</div>
+              <a href="mailto:Info@sanaya-esta.com" class="social-link">Info@sanaya-esta.com</a>
+            </div>
+          </div>
+          </div>
+        </div>
+
+      <!-- Form -->
+      <div class="contact-form-side reveal">
+        <p class="form-note">
+          Have a project in mind? Leave us a message and our engineering
+          team will respond within one business day.
+        </p>
+        <div class="form-two">
+          <div class="form-field">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-input" placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label class="form-label">Company</label>
+            <input type="text" class="form-input" placeholder="Your company">
+          </div>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="you@company.com">
+        </div>
+        <div class="form-field">
+          <label class="form-label">Project Type</label>
+          <input type="text" class="form-input" placeholder="e.g. SCADA, PLC, Pumping Station, Solar...">
+        </div>
+        <div class="form-field">
+          <label class="form-label">Message</label>
+          <textarea class="form-input" rows="5" placeholder="Describe your project or inquiry..."
+            style="resize:vertical"></textarea>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit(event)">Send Message</button>
+        <div class="form-success" id="formSuccess">
+          ✓ Message sent! We'll be in touch shortly.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">SANAYA</div>
+    <div class="footer-copy">
+      &copy; 2026 SANAYA Establishment for Investment. Muscat, Sultanate of Oman.
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+     LIGHTBOX
+══════════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">&#x2715; CLOSE</button>
+    <button class="lightbox-nav lightbox-prev" onclick="lbNav(-1)">&#8592;</button>
+    <img id="lbImg" src="" alt="">
+    <div class="lightbox-caption" id="lbCap"></div>
+    <button class="lightbox-nav lightbox-next" onclick="lbNav(1)">&#8594;</button>
+    <div class="lightbox-counter" id="lbCounter"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
